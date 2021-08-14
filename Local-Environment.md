@@ -11,3 +11,5 @@ $ sam local start-api
 ```
 
 ## Working on AWS services locally
+
+When making changes to AWS services or configurations, deployment will happen automatically for production when a PR gets merged into `main` branch. However, that may not be ideal if you are not sure the changes will work. You can deploy changes to production from your local environment without creating a PR or merging to main by following the instructions on [this page](https://github.com/msoffredi/sudoku-api-server/wiki/Deploying-from-local).
