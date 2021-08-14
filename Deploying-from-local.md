@@ -1,5 +1,7 @@
 # Deploying the Sudoku API from a local development environment
 
+You may want to deploy the app from your local environment **ONLY** if you are working on changes to the deployment configuration or services integrated within the app. Otherwise, the app will deploy automatically when a PR is merged into `main`.
+
 ## Pre-requisites
 
 - You need [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html) installed on your computer
