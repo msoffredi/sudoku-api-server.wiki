@@ -17,12 +17,16 @@ You may want to deploy the app from your local environment **ONLY** if you are w
 
 ## Build
 
-`sam build --use-container`
+```
+$ sam build --use-container
+```
 
 This should build the app artifacts in a folder `.aws-sam`. This is the folder SAM will use to deploy to AWS.
 
 ## Deploy
 
-`sam deploy --no-confirm-changeset --no-fail-on-empty-changeset --stack-name sudoku-api --s3-bucket sudoku-api-production --capabilities CAPABILITY_IAM --region us-east-1`
+```
+$ sam deploy --no-confirm-changeset --no-fail-on-empty-changeset --stack-name sudoku-api --s3-bucket sudoku-api-production --capabilities CAPABILITY_IAM --region us-east-1
+```
 
 This will deploy the app to AWS. SAM will only perform the tasks needed. For example if the domain name is already configured correctly and did not change, it will not recreate.
